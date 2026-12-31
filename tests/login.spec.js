@@ -12,6 +12,7 @@ test.describe('SauceDemo Login Tests', () => {
 
     });
 
+    
     // Test Case 2: Verify successful login
     test('Verify successful login', async ({ page }) => {
 
